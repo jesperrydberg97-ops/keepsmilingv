@@ -1,0 +1,6 @@
+widget-dagens-ide/*.svg
+widget-dagens-ide/.rounds.json
+widget-dagens-ide/kept/
+widget-dagens-ide/index.html
+widget-dagens-ide/preview.json
+widget-dagens-ide/start.js
