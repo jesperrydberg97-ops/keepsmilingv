@@ -1,0 +1,18 @@
+{"skill": "fdf2773c.a606e1dd", "harness": "1.1", 
+  "name": "Persiska byar",
+  "prompt": "Jag vill skapa en widget som är ett spel där jag ska klara uppgifter genom att prata med främlingar i byar. Syftet med spelet är att jag ska lära mig persiska, så för att jag ska kunna gå vidare ska det vara något jag lär mig svaret på eller tar reda på för att klara nivån. Det ska finnas svarsalternativ, jag ska inte prata och karaktärerna behöver inte prata.",
+  "look": {
+    "level": 4,
+    "style": "Lit windows",
+    "idea": "What the stranger says and which answers fit",
+    "hero": "The stranger's line in Persian",
+    "archetype": "tiles",
+    "palette": "flat Persian blue, turquoise houses and answers, warm yellow windows",
+    "type": "rounded, line bold"
+  },
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": []
+}
